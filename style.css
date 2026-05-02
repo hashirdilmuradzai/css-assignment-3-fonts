@@ -1,0 +1,22 @@
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Playwrite+BR:wght@100..400&family=Playwrite+DE+SAS:wght@100..400&family=Playwrite+NO:wght@100..400&family=Playwrite+NZ+Guides&display=swap");
+
+.main-title {
+  text-align: center;
+  font-family: "Playwrite NZ Guides";
+}
+
+.p1 {
+  font-family: "Playwrite DE SAS";
+}
+
+.p2 {
+  font-family: "Playwrite NO";
+}
+
+.p3 {
+  font-family: "Playwrite BR";
+}
+
+.p4 {
+  font-family: "Dancing Script";
+}
